@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-vlm-ocr"
+version = "0.1.0"
+description = "Offline, zero-dependency CLI wrapping local VLMs (LM Studio / Ollama) to convert screenshots and PDFs into clean Markdown or JSON."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+local-vlm-ocr = "local_vlm_ocr.cli:main"
